@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<!-- Import tModLoader mod properties -->
+	<Import Project="..\tModLoader.targets" />
+
+	<!-- General -->
+	<PropertyGroup>
+
+	</PropertyGroup>
+	<ItemGroup>
+		<Reference Include="NetEasy_v0.1.8">
+			<HintPath>lib\NetEasy_v0.1.8.dll</HintPath>
+		</Reference>
+		<Reference Include="NetSerializer">
+			<HintPath>lib\NetSerializer.dll</HintPath>
+		</Reference>
+	</ItemGroup>
+
+	<!-- References -->
+
+</Project>

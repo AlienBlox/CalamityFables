@@ -1,0 +1,3 @@
+*** 0.1.13 Hotfix Changelogs ***
+== Crossmod fixes ==
+- Defeating Desert Scourge and Crabulon counts as defeating the original Calamity Mod's equivalent bosses. This means that defeating Desert Scourge with Fables still enables Sunken Sea drops and spawns from the original Calamity Mod

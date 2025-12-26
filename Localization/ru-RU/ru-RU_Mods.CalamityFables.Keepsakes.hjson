@@ -1,0 +1,19 @@
+Names: {
+	NautilusPendant: Королевский кулон
+	Test: Тестовый кулон
+}
+
+Descriptions: {
+	NautilusPendant: Вручается членам Королевской Эскадры «Ремора».
+	Test: Тест тест откладка привет
+}
+
+NameColors: {
+	NautilusPendant: FFCC41
+	Test: FF0900
+}
+
+TabNames: {
+	Open: Памятные трофеи
+	Close: Закрыть
+}

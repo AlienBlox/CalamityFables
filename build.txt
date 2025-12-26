@@ -1,0 +1,5 @@
+displayName = Calamity Fables
+author = Iban and the Players
+version = 0.1.13
+dllReferences = NetEasy_v0.1.8, NetSerializer
+includeSource = true
